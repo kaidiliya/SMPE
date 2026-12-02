@@ -15,14 +15,13 @@ Homework on the Parallel Quicksort project (folder `ParallelQuicksort/`): re-run
 
 * `ParallelQuicksortNote.md`: Laboratory notebook. It covers the setup, the weaknesses of the original design, seven modified experiments, a comparison on three computers, the improved analysis and the conclusion.
 * `analysis.ipynb`: Jupyter notebook with all the analysis: R code, figures and explanations.
-* `liya_2026-11-10-DataFromTomCode/`: Tom's code and benchmark script run on my laptop.
-* `verona_2026-11-10-DatafromOther/`: My code run on a friend's laptop.
+* `data/`: Data used for analysis
 
 The scripts and the raw data (`.txt`, `.csv`) are in my fork of the project: https://github.com/kaidiliya/M2R-ParallelQuicksort
 
 The notebook reads the data with paths like `data/liya_2026-11-04`.
 
-Teammate: Tom Laucournet's repository: https://github.com/tomlcn/M2R-ParallelQuicksort
+Teammate: Tom Laucournet's repository: https://github.com/tomlcn/Scientific-Methodology-and-Empirical-Experimental-Evaluation/tree/main/quicksortProject
 
 Main result:
 On Tom's laptop and on a friend's laptop, the parallel version is slower for small arrays and faster for big arrays (around 10,000,000 integers), so the size is important when designing the experiment.
