@@ -320,3 +320,8 @@ The computer is also important: on my computer it is slower at every size, with 
 When we say that a program is faster, we should always say for which sizes, on which computer and with which settings we measured it.
 
 The extrapolation shows that on my laptop the parallel version would need an array much bigger than my memory to become faster, so in practice it will not be faster on my laptop.
+
+
+## Changes (1 December 2026)
+
+Moved all the R code and analysis to the Jupyter notebook `analysis.ipynb`, and added a part of why using qt for the confidence intervals. Removed the separate R scripts and the old figures.
